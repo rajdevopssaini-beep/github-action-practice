@@ -1,9 +1,7 @@
 name: GitHub Actions Practice
 
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch: 
  
 jobs:
   hello-world:
