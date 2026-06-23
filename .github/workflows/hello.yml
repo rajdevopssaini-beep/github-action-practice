@@ -1,0 +1,25 @@
+# workflows (no idendation required name work flow)
+#should have name
+name: github actions pratices
+#on workflow should tell when the workflow should run (give indendation by tab)
+on:
+  workflow_dispatch:
+#job what the workflow do (there can be run one or more jobs)
+#should be inside the workflow job is obect need indenation
+jobs:
+# first job in the indentaion
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: say hello to everyone
+        run: echo "hello dosto"
+    #steps: 
+    #should be inside the jobs
+
+  
+
+    
+    
+      
+    
+  
